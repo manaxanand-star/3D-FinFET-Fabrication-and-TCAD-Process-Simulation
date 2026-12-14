@@ -205,18 +205,20 @@ limit potential parasitic capacitance.
 - Copper Interconnect Technology
 - OASIS Layout Format
 
+
 ## Repository Contents
 
 | File | Description |
 |---|---|
-| FinFET_Process_Simulation_Report.pdf | Detailed fabrication process and simulation results |
-| finfet_fi_route.oas | FinFET layout file |
+| FinFET_Process_Simulation_Report.pdf | Detailed fabrication process, 3D structures and process parameter analysis |
+| FinFET_Device_Layout.oas | FinFET device layout in OASIS format |
 | README.md | Project documentation |
 
-## Project Documentation
+## Project Files
 
-- [Detailed Project Report](FinFET_Process_Simulation_Report.pdf)
-- [FinFET OASIS Layout](finfet_fi_route.oas)
+- [Detailed FinFET Process Simulation Report](FinFET_Process_Simulation_Report.pdf)
+- [FinFET OASIS Layout File](FinFET_Device_Layout.oas)
+
 
 ## Future Work
 

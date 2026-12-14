@@ -210,14 +210,15 @@ limit potential parasitic capacitance.
 
 | File | Description |
 |---|---|
-| FinFET_Process_Simulation_Report.pdf | Detailed fabrication process, 3D structures and process parameter analysis |
-| FinFET_Device_Layout.oas | FinFET device layout in OASIS format |
+| FinFET_Process_Simulation_Report.pdf | Detailed fabrication process and simulation results |
+| finfet_fi_route.oas | FinFET device layout in OASIS format |
 | README.md | Project documentation |
 
-## Project Files
+## Project Documentation
 
 - [Detailed FinFET Process Simulation Report](FinFET_Process_Simulation_Report.pdf)
-- [FinFET OASIS Layout File](FinFET_Device_Layout.oas)
+- [FinFET OASIS Layout File](finfet_fi_route.oas)
+
 
 
 ## Future Work
